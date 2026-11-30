@@ -13,4 +13,5 @@
 ## Notes
 - Benchmark timing varies by machine and build type. Use `Release` for performance numbers.
 - Debug builds enable assertions for order book invariants and can be much slower.
+- Run the determinism checks in run_order.md after any change to the tape generator or order book.
 
