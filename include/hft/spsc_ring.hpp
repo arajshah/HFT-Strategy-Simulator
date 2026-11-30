@@ -2,6 +2,7 @@
 //
 // Used to pass events between the pipeline stages without locking;
 // the producer owns the tail and the consumer owns the head.
+// try_push returns false when the ring is full instead of blocking.
 
 #pragma once
 
