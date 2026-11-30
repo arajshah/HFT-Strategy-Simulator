@@ -1,5 +1,6 @@
 # Run Order (repro checklist)
 
+Run the steps in order: the tape generated in step 2 is the input to steps 3-6.
 ## 1) Build (Release)
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
