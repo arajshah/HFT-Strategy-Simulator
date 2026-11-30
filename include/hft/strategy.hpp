@@ -1,4 +1,5 @@
 // Strategy interface and the periodic taker baseline: one aggressive order every N events.
+// The baseline skips event 0 and fires on every Nth event after that.
 #pragma once
 
 #include "hft/event.hpp"
