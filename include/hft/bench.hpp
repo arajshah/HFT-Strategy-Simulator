@@ -1,4 +1,5 @@
 // Benchmark harness: runs the engine over generated events and reports timing and counts.
+// bench_repeat reports min/median/max events-per-second across iterations.
 #pragma once
 
 #include "hft/event.hpp"
