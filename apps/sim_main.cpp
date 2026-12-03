@@ -2,6 +2,7 @@
 //
 // Loads a tape of events from CSV, optionally generates one, and runs
 // the matching engine twice to verify deterministic replay.
+// Default scenario is a small FIFO demo; --scenario gen_v1 generates events instead.
 
 #include "hft/bench.hpp"
 #include "hft/engine.hpp"
