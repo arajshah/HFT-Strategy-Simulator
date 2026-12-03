@@ -1,4 +1,5 @@
 // CSV tape reader and writer for the versioned event format.
+// Tapes start with a #hft_tape_v1 header line; comment lines are ignored on read.
 #pragma once
 
 #include "hft/event.hpp"
