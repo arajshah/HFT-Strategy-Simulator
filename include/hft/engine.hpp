@@ -1,4 +1,5 @@
 // Matching engine: applies a sorted event stream to one order book and returns fills.
+// Events are sorted deterministically inside run before matching.
 #pragma once
 
 #include "hft/event.hpp"
