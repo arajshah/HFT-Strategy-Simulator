@@ -1,5 +1,6 @@
 // Pipeline: replays the event stream through the staged pipeline version
 // of the engine instead of the single-threaded run.
+// The staged pipeline replays the same event stream as the engine.
 
 #include "hft/pipeline.hpp"
 
