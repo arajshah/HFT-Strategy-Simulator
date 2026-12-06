@@ -1,5 +1,6 @@
 // Engine: replays a deterministically sorted event stream through the
 // order book, collects the fills, and records the final top of book.
+// Fills and the final top of book are collected from the replay.
 
 #include "hft/engine.hpp"
 
