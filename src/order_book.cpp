@@ -1,5 +1,6 @@
 // Limit order book: price-time priority matching for limit adds and
 // cancels, with best bid and ask, level quantities, and invariant checks.
+// Matching follows price-time priority for limit adds and cancels.
 
 #include "hft/order_book.hpp"
 
