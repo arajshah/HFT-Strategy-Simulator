@@ -1,5 +1,6 @@
 // Strategy runner: replays a recorded tape through the order book and
 // feeds the evolving mid price to a strategy, collecting its run result.
+// PnL is marked to market at the final mid price.
 
 #include "hft/strategy_runner.hpp"
 
