@@ -1,4 +1,5 @@
 // Producer/consumer pipeline runner: same results as the engine, via one writer thread.
+// The threaded path exists to check it matches the single-threaded engine.
 #pragma once
 
 #include "hft/engine.hpp"  // RunResult
