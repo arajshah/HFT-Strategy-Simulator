@@ -1,4 +1,5 @@
 // Deterministic event generator for benchmarks and the pipeline runner.
+// Default mid price is 101 ticks with passive orders up to 5 ticks away.
 #pragma once
 
 #include "hft/event.hpp"
