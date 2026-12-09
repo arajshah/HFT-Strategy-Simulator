@@ -1,4 +1,5 @@
 // Price-time priority order book with best bid/ask lookup and cancel support.
+// Resting orders sit in price-level queues ordered by arrival time.
 #pragma once
 
 #include "hft/order.hpp"
