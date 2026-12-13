@@ -2,6 +2,7 @@
 // over a replayed event stream and reports events per second and
 // nanoseconds per event, including per-iteration breakdowns.
 // Results are reported as events per second and nanoseconds per event.
+// Repeated runs summarize minimum, median, and maximum performance.
 
 #include "hft/bench.hpp"
 
