@@ -1,4 +1,5 @@
 // Strategy runner: replays the tape through one order book and tracks fills and PnL.
+// Strategy orders use identifiers above the maximum identifier in the event tape.
 #pragma once
 
 #include "hft/event.hpp"
