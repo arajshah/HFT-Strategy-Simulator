@@ -1,5 +1,6 @@
 // Strategy interface and the periodic taker baseline: one aggressive order every N events.
 // The baseline skips event 0 and fires on every Nth event after that.
+// Strategies receive the current best bid and ask through a market view.
 #pragma once
 
 #include "hft/event.hpp"
