@@ -4,6 +4,7 @@
 // side distinguishes bids from asks.
 // Orders match in price-time priority, FIFO within a price level.
 // Each order carries a 64-bit unsigned identifier.
+// A default-constructed order is a buy with zero price and quantity.
 
 #pragma once
 
