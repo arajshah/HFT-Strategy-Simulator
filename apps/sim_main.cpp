@@ -1,4 +1,5 @@
 // sim_main: command-line entry point for the HFT strategy simulator.
+// Strategy mode reports fills, final position, cash, and mark-to-market profit and loss.
 //
 // Loads a tape of events from CSV, optionally generates one, and runs
 // the matching engine twice to verify deterministic replay.
