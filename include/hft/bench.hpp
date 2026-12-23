@@ -1,4 +1,5 @@
 // Benchmark harness: runs the engine over generated events and reports timing and counts.
+// BenchResult records event counts, fill counts, traded quantity, and timing metrics.
 // bench_repeat reports min/median/max events-per-second across iterations.
 #pragma once
 
