@@ -1,6 +1,7 @@
 // Tape: CSV reading and writing for recorded event streams, including
 // side and event-type conversion and integer parsing helpers.
 // Files start with a hft_tape_v1 marker line and an 8-column header row.
+// read_events_csv returns an empty vector and reports an error if a row is malformed.
 
 #include "hft/tape.hpp"
 
