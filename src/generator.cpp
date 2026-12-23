@@ -2,6 +2,7 @@
 // price, then emits adds and cancels from a small xorshift RNG, with a
 // fraction of aggressive orders that cross the spread to create fills.
 // Aggressive orders cross the spread so the replay produces fills.
+// Cancellation events select previously submitted order IDs at random.
 
 #include "hft/generator.hpp"
 
