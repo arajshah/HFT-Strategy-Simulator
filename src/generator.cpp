@@ -1,6 +1,7 @@
 // Deterministic event generator: seeds a symmetric book around the mid
 // price, then emits adds and cancels from a small xorshift RNG, with a
 // fraction of aggressive orders that cross the spread to create fills.
+// Generated add events use quantities sampled uniformly from 1 to 50.
 // Aggressive orders cross the spread so the replay produces fills.
 // Cancellation events select previously submitted order IDs at random.
 
