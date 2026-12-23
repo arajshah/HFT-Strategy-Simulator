@@ -1,5 +1,6 @@
 // Limit order book: price-time priority matching for limit adds and
 // cancels, with best bid and ask, level quantities, and invariant checks.
+// Fills execute at the resting maker order's price.
 // Matching follows price-time priority for limit adds and cancels.
 // Unfilled portions of incoming orders rest at their limit price in FIFO order.
 
