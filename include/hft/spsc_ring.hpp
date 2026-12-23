@@ -1,4 +1,5 @@
 // SpscRing: a lock-free single-producer single-consumer ring buffer.
+// Ring indices wrap using a power-of-two capacity mask.
 // try_pop returns false when the ring is empty without blocking.
 //
 // Used to pass events between the pipeline stages without locking;
