@@ -4,6 +4,7 @@
 // timestamp and a sequence number that breaks ties deterministically.
 // Events are sorted by timestamp, then sequence, before processing.
 // Factory methods initialize the payload for each event type.
+// Add-limit and cancel events share the same timestamp fields.
 
 #pragma once
 
