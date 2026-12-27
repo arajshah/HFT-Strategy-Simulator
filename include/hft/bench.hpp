@@ -2,6 +2,7 @@
 // bench_run_pipeline exposes the producer/consumer execution path.
 // BenchResult records event counts, fill counts, traded quantity, and timing metrics.
 // bench_repeat reports min/median/max events-per-second across iterations.
+// Timing is reported alongside event and fill counts.
 #pragma once
 
 #include "hft/event.hpp"
