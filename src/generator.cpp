@@ -4,6 +4,7 @@
 // Generated add events use quantities sampled uniformly from 1 to 50.
 // Aggressive orders cross the spread so the replay produces fills.
 // Cancellation events select previously submitted order IDs at random.
+// Initial book seeding creates three sell orders and two buy orders.
 
 #include "hft/generator.hpp"
 
