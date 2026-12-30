@@ -13,6 +13,8 @@ A deterministic, event-driven limit order book (LOB) simulator for experimenting
 
 ## Build
 
+The Release and Debug configurations use separate build directories.
+
 ### Release
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
