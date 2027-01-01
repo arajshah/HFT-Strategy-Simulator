@@ -5,6 +5,7 @@
 // Events are sorted by timestamp, then sequence, before processing.
 // Factory methods initialize the payload for each event type.
 // Add-limit and cancel events share the same timestamp fields.
+// Add-limit events carry an order, while cancel events carry an order ID.
 
 #pragma once
 
